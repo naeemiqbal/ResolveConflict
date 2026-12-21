@@ -3,11 +3,11 @@
 public class Hello{
 
 	public static void main(String[] args){
-		sayHellos();
+		sayHello();
 	
 	}
 	
 	static String Hello(){
-		return "Hello World!;
+		return "Hello good old World!;
 	}
 }
