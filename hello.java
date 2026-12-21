@@ -10,9 +10,9 @@ public class Hello{
 	}
 	
 	static String Hello(){
-		return "Hello World! \nThe time is " + new java.util.Date();
+		return "Hello  good old World! \nThe time is " + new java.util.Date();	
 	}
-	
+		
 	static String Hello(String name){
 		return "Hello " + name + "!";
 	}
